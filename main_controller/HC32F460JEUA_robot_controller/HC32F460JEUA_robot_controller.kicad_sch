@@ -5,9 +5,9 @@
 	(uuid "e4743b35-ca84-411d-a203-63bc6558e79f")
 	(paper "A4")
 	(title_block
-		(date "2026-08-30")
+		(date "2026-10-31")
 		(rev "0.1")
-		(company "Firefly Workshop")
+		(company "Firefly WorkShop")
 	)
 	(lib_symbols
 		(symbol "Library:ASMD2920-700-30V"
@@ -1159,7 +1159,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 31.75 10.16 0)
+				(at 0 35.052 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1169,7 +1169,7 @@
 				)
 			)
 			(property "Value" "HC32F460JEUA-QFN48TR"
-				(at 31.75 -63.5 0)
+				(at -0.762 33.274 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1179,7 +1179,7 @@
 				)
 			)
 			(property "Footprint" "Library:QFN-48_L5.0-W5.0-P0.35-TL-EP3.7"
-				(at 31.75 -66.04 0)
+				(at 0 -36.83 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1190,7 +1190,7 @@
 				)
 			)
 			(property "Datasheet" "https://lcsc.com/product-detail/Other-Processors-and-Microcontrollers-MCUs_HDSC-HC32F460JEUA-QFN48TR_C784657.html"
-				(at 31.75 -68.58 0)
+				(at 0 -39.37 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1201,7 +1201,7 @@
 				)
 			)
 			(property "Description" "HC32F460JEUA-QFN48TR"
-				(at 34.29 -2.54 0)
+				(at 0.762 28.702 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1212,7 +1212,7 @@
 				)
 			)
 			(property "Manufacturer" "XHSC(小华)"
-				(at 31.75 -71.12 0)
+				(at 0 -41.91 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1223,7 +1223,7 @@
 				)
 			)
 			(property "LCSC Part" "C784657"
-				(at 31.75 -73.66 0)
+				(at 0 -44.45 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1235,8 +1235,8 @@
 			)
 			(symbol "HC32F460JEUA-QFN48TR_1_1"
 				(rectangle
-					(start 2.54 2.54)
-					(end 60.96 -60.96)
+					(start -19.05 31.75)
+					(end 19.05 -31.75)
 					(stroke
 						(width 0.254)
 						(type solid)
@@ -1246,7 +1246,7 @@
 					)
 				)
 				(circle
-					(center 3.81 1.27)
+					(center -17.78 30.48)
 					(radius 0.38)
 					(stroke
 						(width 0.254)
@@ -1257,7 +1257,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 0 0)
+					(at -21.59 29.21 0)
 					(length 2.54)
 					(name "PH2"
 						(effects
@@ -1275,7 +1275,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -2.54 0)
+					(at -21.59 26.67 0)
 					(length 2.54)
 					(name "PC13"
 						(effects
@@ -1293,7 +1293,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -5.08 0)
+					(at -21.59 24.13 0)
 					(length 2.54)
 					(name "PC14/XTAL32_OUT"
 						(effects
@@ -1311,7 +1311,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -7.62 0)
+					(at -21.59 21.59 0)
 					(length 2.54)
 					(name "PC15/XTAL32_IN"
 						(effects
@@ -1329,7 +1329,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -10.16 0)
+					(at -21.59 19.05 0)
 					(length 2.54)
 					(name "PH0/XTAL_IN"
 						(effects
@@ -1347,7 +1347,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -12.7 0)
+					(at -21.59 16.51 0)
 					(length 2.54)
 					(name "PH1/XTAL_OUT"
 						(effects
@@ -1365,7 +1365,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -15.24 0)
+					(at -21.59 13.97 0)
 					(length 2.54)
 					(name "NRST"
 						(effects
@@ -1383,7 +1383,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -17.78 0)
+					(at -21.59 11.43 0)
 					(length 2.54)
 					(name "AVSS/VREFL"
 						(effects
@@ -1401,7 +1401,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -20.32 0)
+					(at -21.59 8.89 0)
 					(length 2.54)
 					(name "AVCC/VREFH"
 						(effects
@@ -1419,7 +1419,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -22.86 0)
+					(at -21.59 6.35 0)
 					(length 2.54)
 					(name "PA0/ADC1_IN0"
 						(effects
@@ -1437,7 +1437,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -25.4 0)
+					(at -21.59 3.81 0)
 					(length 2.54)
 					(name "PA1/ADC1_IN1"
 						(effects
@@ -1455,7 +1455,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -27.94 0)
+					(at -21.59 1.27 0)
 					(length 2.54)
 					(name "PA2/ADC1_IN2"
 						(effects
@@ -1473,7 +1473,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -30.48 0)
+					(at -21.59 -1.27 0)
 					(length 2.54)
 					(name "PA3/ADC1_IN3"
 						(effects
@@ -1491,7 +1491,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -33.02 0)
+					(at -21.59 -3.81 0)
 					(length 2.54)
 					(name "PA4/ADC12_IN4"
 						(effects
@@ -1509,7 +1509,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -35.56 0)
+					(at -21.59 -6.35 0)
 					(length 2.54)
 					(name "PA5/ADC12_IN5"
 						(effects
@@ -1527,7 +1527,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -38.1 0)
+					(at -21.59 -8.89 0)
 					(length 2.54)
 					(name "PA6/ADC12_IN6"
 						(effects
@@ -1545,7 +1545,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -40.64 0)
+					(at -21.59 -11.43 0)
 					(length 2.54)
 					(name "PA7/ADC12_IN7"
 						(effects
@@ -1563,7 +1563,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -43.18 0)
+					(at -21.59 -13.97 0)
 					(length 2.54)
 					(name "PB0/ADC12_IN8"
 						(effects
@@ -1581,7 +1581,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -45.72 0)
+					(at -21.59 -16.51 0)
 					(length 2.54)
 					(name "PB1/ADC12_IN9"
 						(effects
@@ -1599,7 +1599,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -48.26 0)
+					(at -21.59 -19.05 0)
 					(length 2.54)
 					(name "PB2/PVD2EXINP"
 						(effects
@@ -1617,7 +1617,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -50.8 0)
+					(at -21.59 -21.59 0)
 					(length 2.54)
 					(name "PB10"
 						(effects
@@ -1635,7 +1635,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -53.34 0)
+					(at -21.59 -24.13 0)
 					(length 2.54)
 					(name "VCAP_1"
 						(effects
@@ -1653,7 +1653,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -55.88 0)
+					(at -21.59 -26.67 0)
 					(length 2.54)
 					(name "VSS"
 						(effects
@@ -1671,7 +1671,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -58.42 0)
+					(at -21.59 -29.21 0)
 					(length 2.54)
 					(name "VCC"
 						(effects
@@ -1689,7 +1689,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -58.42 180)
+					(at 21.59 -29.21 180)
 					(length 2.54)
 					(name "PB12"
 						(effects
@@ -1707,7 +1707,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -55.88 180)
+					(at 21.59 -26.67 180)
 					(length 2.54)
 					(name "PB13"
 						(effects
@@ -1725,7 +1725,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -53.34 180)
+					(at 21.59 -24.13 180)
 					(length 2.54)
 					(name "PB14"
 						(effects
@@ -1743,7 +1743,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -50.8 180)
+					(at 21.59 -21.59 180)
 					(length 2.54)
 					(name "PB15"
 						(effects
@@ -1761,7 +1761,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -48.26 180)
+					(at 21.59 -19.05 180)
 					(length 2.54)
 					(name "PA8"
 						(effects
@@ -1779,7 +1779,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -45.72 180)
+					(at 21.59 -16.51 180)
 					(length 2.54)
 					(name "PA9/USBFS_VBUS"
 						(effects
@@ -1797,7 +1797,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -43.18 180)
+					(at 21.59 -13.97 180)
 					(length 2.54)
 					(name "PA10/USBFS_ID"
 						(effects
@@ -1815,7 +1815,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -40.64 180)
+					(at 21.59 -11.43 180)
 					(length 2.54)
 					(name "PA11/USBFS_DM"
 						(effects
@@ -1833,7 +1833,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -38.1 180)
+					(at 21.59 -8.89 180)
 					(length 2.54)
 					(name "PA12/USBFS_DP"
 						(effects
@@ -1851,7 +1851,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -35.56 180)
+					(at 21.59 -6.35 180)
 					(length 2.54)
 					(name "PA13/JTMS_SWDIO"
 						(effects
@@ -1869,7 +1869,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -33.02 180)
+					(at 21.59 -3.81 180)
 					(length 2.54)
 					(name "VSS"
 						(effects
@@ -1887,7 +1887,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -30.48 180)
+					(at 21.59 -1.27 180)
 					(length 2.54)
 					(name "VCC"
 						(effects
@@ -1905,7 +1905,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -27.94 180)
+					(at 21.59 1.27 180)
 					(length 2.54)
 					(name "PA14/JTCK_SWCLK"
 						(effects
@@ -1923,7 +1923,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -25.4 180)
+					(at 21.59 3.81 180)
 					(length 2.54)
 					(name "PA15/JTDI"
 						(effects
@@ -1941,7 +1941,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -22.86 180)
+					(at 21.59 6.35 180)
 					(length 2.54)
 					(name "PB3/JTDO_TRACESWO"
 						(effects
@@ -1959,7 +1959,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -20.32 180)
+					(at 21.59 8.89 180)
 					(length 2.54)
 					(name "PB4/NJTRST"
 						(effects
@@ -1977,7 +1977,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -17.78 180)
+					(at 21.59 11.43 180)
 					(length 2.54)
 					(name "PB5"
 						(effects
@@ -1995,7 +1995,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -15.24 180)
+					(at 21.59 13.97 180)
 					(length 2.54)
 					(name "PB6"
 						(effects
@@ -2013,7 +2013,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -12.7 180)
+					(at 21.59 16.51 180)
 					(length 2.54)
 					(name "PB7"
 						(effects
@@ -2031,7 +2031,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -10.16 180)
+					(at 21.59 19.05 180)
 					(length 2.54)
 					(name "PB11/MD"
 						(effects
@@ -2049,7 +2049,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -7.62 180)
+					(at 21.59 21.59 180)
 					(length 2.54)
 					(name "PB8"
 						(effects
@@ -2067,7 +2067,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -5.08 180)
+					(at 21.59 24.13 180)
 					(length 2.54)
 					(name "PB9"
 						(effects
@@ -2085,7 +2085,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 -2.54 180)
+					(at 21.59 26.67 180)
 					(length 2.54)
 					(name "VSS"
 						(effects
@@ -2103,7 +2103,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 63.5 0 180)
+					(at 21.59 29.21 180)
 					(length 2.54)
 					(name "VCC"
 						(effects
@@ -2121,7 +2121,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 31.75 5.08 270)
+					(at 0 -34.29 90)
 					(length 2.54)
 					(name "EP"
 						(effects
@@ -2936,270 +2936,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Library:TJA1051TK-3"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -10.16 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "TJA1051TK-3"
-				(at 1.27 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Library:HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
-				(at 0 -20.828 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/TJA1051.pdf"
-				(at 0 -24.892 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "High-Speed CAN Transceiver, separate VIO, silent mode, VSON-8 (DFN-8)"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TJA1051TK/3"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*VSON*3x3mm*P0.65mm*EP1.6*x2.4*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TJA1051TK-3_0_1"
-				(rectangle
-					(start -10.16 7.62)
-					(end 10.16 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TJA1051TK-3_1_1"
-				(pin input line
-					(at -12.7 5.08 0)
-					(length 2.54)
-					(name "TXD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 10.16 270)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -12.7 2.54 0)
-					(length 2.54)
-					(name "RXD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -12.7 -2.54 0)
-					(length 2.54)
-					(name "VIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 -2.54 180)
-					(length 2.54)
-					(name "CANL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 2.54 180)
-					(length 2.54)
-					(name "CANH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -5.08 0)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4031,6 +3767,270 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "TJA1051TK-3_1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -0.762 10.922 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TJA1051TK-3"
+				(at -5.588 9.144 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Library:HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
+				(at 0 -20.828 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/TJA1051.pdf"
+				(at 0 -24.892 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "High-Speed CAN Transceiver, separate VIO, silent mode, VSON-8 (DFN-8)"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TJA1051TK/3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*VSON*3x3mm*P0.65mm*EP1.6*x2.4*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TJA1051TK-3_1_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TJA1051TK-3_1_1_1"
+				(pin input line
+					(at -10.16 3.81 0)
+					(length 2.54)
+					(name "TXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -10.16 1.27 0)
+					(length 2.54)
+					(name "RXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 -1.27 0)
+					(length 2.54)
+					(name "VIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 -1.27 180)
+					(length 2.54)
+					(name "CANL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 1.27 180)
+					(length 2.54)
+					(name "CANH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -3.81 0)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3.3V"
 			(power global)
 			(pin_numbers
@@ -4324,13 +4324,13 @@
 	)
 	(text "24V_IN->防过流->防反接->防过压"
 		(exclude_from_sim no)
-		(at 68.072 66.548 0)
+		(at 77.978 66.548 0)
 		(effects
 			(font
 				(face "KiCad Font")
-				(size 2.8194 2.8194)
-				(thickness 0.5639)
-				(bold yes)
+				(size 2.032 2.032)
+				(thickness 0.254)
+				(italic yes)
 			)
 		)
 		(uuid "4bb575e6-af91-463b-abe7-7c6b9a331e9e")
@@ -4342,8 +4342,7 @@
 			(font
 				(face "KiCad Font")
 				(size 2.032 2.032)
-				(thickness 0.4064)
-				(bold yes)
+				(thickness 0.254)
 				(italic yes)
 			)
 		)
@@ -4356,8 +4355,7 @@
 			(font
 				(face "KiCad Font")
 				(size 2.032 2.032)
-				(thickness 0.4064)
-				(bold yes)
+				(thickness 0.254)
 				(italic yes)
 			)
 		)
@@ -4460,12 +4458,6 @@
 		(uuid "3ec3222e-00e0-4341-9250-1687b974d08d")
 	)
 	(junction
-		(at 262.89 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "403a36b4-91f6-4888-87f2-cf8cc72f687f")
-	)
-	(junction
 		(at 88.9 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4478,16 +4470,10 @@
 		(uuid "418cd40b-b8de-4239-94ce-cbec20452a35")
 	)
 	(junction
-		(at 247.65 95.25)
+		(at 246.38 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4af23593-be25-494b-9916-680fc1e1cf8e")
-	)
-	(junction
-		(at 262.89 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4c0d83f9-52d4-484d-b0d4-74fd75910732")
 	)
 	(junction
 		(at 82.55 130.81)
@@ -4574,16 +4560,16 @@
 		(uuid "8de3828e-8ad4-44f8-980e-4da19ae0b981")
 	)
 	(junction
+		(at 229.87 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "990ae8b6-7fca-45c4-b271-c90e90aeeed0")
+	)
+	(junction
 		(at 34.29 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9ab67024-0bb1-4be5-abb8-2115a5005dc7")
-	)
-	(junction
-		(at 229.87 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a150d50f-77a0-4bfa-a620-19ed0380a5a7")
 	)
 	(junction
 		(at 45.72 140.97)
@@ -4616,10 +4602,16 @@
 		(uuid "cf9711d7-cc9f-4a50-bfda-0e2ca79b1b76")
 	)
 	(junction
-		(at 276.86 113.03)
+		(at 260.35 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "dfb7171c-465d-4d7e-8b2d-32082d6628a1")
+		(uuid "d14f614d-b820-42ee-9bdd-df5825aa0955")
+	)
+	(junction
+		(at 260.35 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d69d7625-3e4f-4865-80b6-71aba60b53f1")
 	)
 	(junction
 		(at 22.86 130.81)
@@ -4628,7 +4620,7 @@
 		(uuid "e11c5f08-f819-479c-8f28-11275ff01ff2")
 	)
 	(junction
-		(at 57.15 167.64)
+		(at 53.34 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e2552b8e-99de-4c48-bea1-8d68a67d2155")
@@ -4638,6 +4630,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e658ea1c-04a5-4c53-b15a-618c153d1d45")
+	)
+	(junction
+		(at 275.59 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f88a9ebf-2053-41b5-b132-4d359e79f0cc")
 	)
 	(no_connect
 		(at 68.58 88.9)
@@ -4685,13 +4683,23 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 102.87) (xy 260.35 104.14)
+			(xy 264.16 111.76) (xy 262.89 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "011b6b56-df8c-4da2-9ca0-d25b5fc67f03")
+		(uuid "00f2ef25-7e2a-45af-a5f0-ac7b877f019d")
+	)
+	(wire
+		(pts
+			(xy 264.16 106.68) (xy 264.16 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05342375-addb-43a5-8e59-cc09b7fafe48")
 	)
 	(wire
 		(pts
@@ -4725,6 +4733,26 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 107.95) (xy 256.54 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1898d1b9-9803-41f4-9af8-2ab799344c3a")
+	)
+	(wire
+		(pts
+			(xy 273.05 115.57) (xy 275.59 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19347694-b1f8-4f35-8026-81b42f56da47")
+	)
+	(wire
+		(pts
 			(xy 49.53 125.73) (xy 49.53 128.27)
 		)
 		(stroke
@@ -4745,13 +4773,13 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 110.49) (xy 265.43 110.49)
+			(xy 262.89 113.03) (xy 260.35 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "21d32bb6-540c-4bc5-8a9b-0bc5059f8c00")
+		(uuid "210bb85a-f333-4f31-8d1c-e962fbf39ebc")
 	)
 	(wire
 		(pts
@@ -4775,13 +4803,13 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 102.87) (xy 265.43 105.41)
+			(xy 257.81 105.41) (xy 260.35 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2d0f57d1-2478-46f2-9361-702dc893b434")
+		(uuid "2bebafc1-987e-4ff9-9a09-12b5ce72b42f")
 	)
 	(wire
 		(pts
@@ -4815,16 +4843,6 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 113.03) (xy 276.86 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2feae3d6-3b31-49df-a996-6712f5bcc22e")
-	)
-	(wire
-		(pts
 			(xy 283.21 48.26) (xy 267.97 48.26)
 		)
 		(stroke
@@ -4855,13 +4873,23 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 109.22) (xy 260.35 110.49)
+			(xy 236.22 110.49) (xy 233.68 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "353590e8-a986-4555-b384-6d2dbdeffdbb")
+		(uuid "3313f018-b94d-478a-be67-9d2ae2489e3b")
+	)
+	(wire
+		(pts
+			(xy 264.16 110.49) (xy 264.16 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39edbac9-7feb-412e-b025-c3b7b42daf15")
 	)
 	(wire
 		(pts
@@ -4885,16 +4913,6 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 109.22) (xy 234.95 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3cca70b8-9cda-40ac-93a9-0c80bff1f5d0")
-	)
-	(wire
-		(pts
 			(xy 43.18 123.19) (xy 49.53 123.19)
 		)
 		(stroke
@@ -4915,16 +4933,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 116.84) (xy 234.95 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ef372d3-c120-4d49-9747-7f3304cb6abf")
-	)
-	(wire
-		(pts
 			(xy 72.39 123.19) (xy 72.39 125.73)
 		)
 		(stroke
@@ -4935,7 +4943,7 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 100.33) (xy 276.86 101.6)
+			(xy 274.32 102.87) (xy 275.59 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4945,7 +4953,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 104.14) (xy 234.95 104.14)
+			(xy 222.25 107.95) (xy 236.22 107.95)
 		)
 		(stroke
 			(width 0)
@@ -4965,6 +4973,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 111.76) (xy 229.87 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fedb2ef-dcad-48e8-90d0-2b4b069cc8bf")
+	)
+	(wire
+		(pts
 			(xy 45.72 71.12) (xy 52.07 71.12)
 		)
 		(stroke
@@ -4975,6 +4993,16 @@
 	)
 	(wire
 		(pts
+			(xy 257.81 113.03) (xy 256.54 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "532146af-5fb2-4372-8cf2-d632069432e2")
+	)
+	(wire
+		(pts
 			(xy 43.18 133.35) (xy 45.72 133.35)
 		)
 		(stroke
@@ -4982,6 +5010,16 @@
 			(type default)
 		)
 		(uuid "53b5a178-5c76-4133-bac2-e795ae1ad60c")
+	)
+	(wire
+		(pts
+			(xy 256.54 111.76) (xy 256.54 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "540864a1-9abc-49a5-979e-3a30b8192085")
 	)
 	(wire
 		(pts
@@ -5015,23 +5053,13 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 101.6) (xy 234.95 101.6)
+			(xy 222.25 105.41) (xy 236.22 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "604e1f7c-6fed-41f9-9ffc-e362b0a596a1")
-	)
-	(wire
-		(pts
-			(xy 265.43 110.49) (xy 265.43 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62a18dae-1e16-4706-a8d9-baa9d2f66569")
 	)
 	(wire
 		(pts
@@ -5085,16 +5113,6 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 102.87) (xy 265.43 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b4ff160-c843-4a60-b973-d6634b171061")
-	)
-	(wire
-		(pts
 			(xy 72.39 123.19) (xy 88.9 123.19)
 		)
 		(stroke
@@ -5105,7 +5123,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 165.1) (xy 57.15 167.64)
+			(xy 53.34 170.18) (xy 53.34 172.72)
 		)
 		(stroke
 			(width 0)
@@ -5135,7 +5153,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 167.64) (xy 57.15 170.18)
+			(xy 53.34 172.72) (xy 53.34 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5245,6 +5263,26 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 110.49) (xy 232.41 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85114f06-27d2-4fce-9ffd-5644e6a11805")
+	)
+	(wire
+		(pts
+			(xy 260.35 113.03) (xy 257.81 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "867e2abc-e1d8-4b4d-aecc-3c3f30df924a")
+	)
+	(wire
+		(pts
 			(xy 49.53 139.7) (xy 48.26 140.97)
 		)
 		(stroke
@@ -5325,13 +5363,13 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 110.49) (xy 262.89 110.49)
+			(xy 256.54 106.68) (xy 257.81 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9ca1bcba-d497-4a55-ae56-f66fde9b5037")
+		(uuid "9900f7f1-8d85-4529-9a53-f28b9033131b")
 	)
 	(wire
 		(pts
@@ -5395,7 +5433,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 95.25) (xy 247.65 96.52)
+			(xy 246.38 100.33) (xy 246.38 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5415,7 +5453,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 95.25) (xy 247.65 95.25)
+			(xy 242.57 100.33) (xy 246.38 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5485,16 +5523,6 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 101.6) (xy 276.86 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5c5c5c9-7735-4edb-887a-e5cb965a521d")
-	)
-	(wire
-		(pts
 			(xy 49.53 128.27) (xy 49.53 130.81)
 		)
 		(stroke
@@ -5535,13 +5563,13 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 102.87) (xy 262.89 102.87)
+			(xy 262.89 105.41) (xy 264.16 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c81fd8ee-825b-497d-9234-a5f73c64147c")
+		(uuid "c8385af4-2719-4ab5-ab3d-008b36b63759")
 	)
 	(wire
 		(pts
@@ -5555,7 +5583,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 100.33) (xy 275.59 100.33)
+			(xy 273.05 102.87) (xy 274.32 102.87)
 		)
 		(stroke
 			(width 0)
@@ -5635,7 +5663,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 116.84) (xy 276.86 113.03)
+			(xy 275.59 104.14) (xy 275.59 115.57)
 		)
 		(stroke
 			(width 0)
@@ -5702,6 +5730,16 @@
 			(type default)
 		)
 		(uuid "f6cdb3c7-dfd5-406b-93f3-afc23bd75305")
+	)
+	(wire
+		(pts
+			(xy 260.35 105.41) (xy 262.89 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f73a24b4-473c-4a24-8b85-f663f02e2693")
 	)
 	(wire
 		(pts
@@ -14546,7 +14584,7 @@
 		(uuid "4ffae821-f75d-46ce-aa6b-80ea4b15d8bd")
 	)
 	(label "MCU_CAN_TX"
-		(at 220.98 101.6 0)
+		(at 222.25 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14586,7 +14624,7 @@
 		(uuid "a442786b-0b38-45c9-ae4f-990194c2c81a")
 	)
 	(label "MCU_CAN_RX"
-		(at 220.98 104.14 0)
+		(at 222.25 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15024,7 +15062,7 @@
 	)
 	(symbol
 		(lib_id "Library:XT30PW-M")
-		(at 274.32 113.03 90)
+		(at 273.05 115.57 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15034,7 +15072,7 @@
 		(dnp no)
 		(uuid "0b395c16-fe32-4cd8-9179-ee9ec3cbb33c")
 		(property "Reference" "CN2"
-			(at 268.224 111.76 90)
+			(at 266.954 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15045,7 +15083,7 @@
 			)
 		)
 		(property "Value" "XT30PW-M"
-			(at 262.636 113.538 90)
+			(at 261.366 116.078 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15056,7 +15094,7 @@
 			)
 		)
 		(property "Footprint" "Library:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
-			(at 284.48 106.68 0)
+			(at 283.21 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15067,7 +15105,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/New-Arrivals_Changzhou-Amass-Elec-XT30PW-MMale-head_C431092.html"
-			(at 287.02 106.68 0)
+			(at 285.75 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15078,7 +15116,7 @@
 			)
 		)
 		(property "Description" "XT30PW-M"
-			(at 274.32 113.03 0)
+			(at 273.05 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15089,7 +15127,7 @@
 			)
 		)
 		(property "Manufacturer" "AMASS(艾迈斯)"
-			(at 289.56 106.68 0)
+			(at 288.29 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15100,7 +15138,7 @@
 			)
 		)
 		(property "LCSC Part" "C431092"
-			(at 292.1 106.68 0)
+			(at 290.83 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15450,110 +15488,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Library:TJA1051TK-3")
-		(at 247.65 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1dc70e1d-1f85-4187-854b-d6807b00e81e")
-		(property "Reference" "U5"
-			(at 249.7933 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TJA1051TK-3"
-			(at 249.7933 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Library:HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
-			(at 247.65 127.508 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/TJA1051.pdf"
-			(at 247.65 131.572 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "High-Speed CAN Transceiver, separate VIO, silent mode, VSON-8 (DFN-8)"
-			(at 247.65 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2ead4346-d22e-4918-8a98-c088e35f5108")
-		)
-		(pin "4"
-			(uuid "1dbce46f-86e6-4400-a7d0-2864e6eb5eeb")
-		)
-		(pin "5"
-			(uuid "409721e7-0327-43fe-89cf-1f7c727c053c")
-		)
-		(pin "6"
-			(uuid "dfc30bb5-92ef-439f-a143-3c8763cd250f")
-		)
-		(pin "1"
-			(uuid "b6cc5dc1-4de1-4246-8c6c-1411efd061ed")
-		)
-		(pin "8"
-			(uuid "3ec41895-2601-4515-bccd-1a440933bdf0")
-		)
-		(pin "3"
-			(uuid "b62e2901-c992-4aa6-adeb-c0ff6ee9dc6a")
-		)
-		(pin "7"
-			(uuid "c0e215b3-ad7c-47ff-8ee1-b1ec6ffc91b5")
-		)
-		(pin "9"
-			(uuid "e378d163-568d-412e-a9a0-bbc6627eb837")
-		)
-		(instances
-			(project "HC32F460JEUA_robot_controller"
-				(path "/e4743b35-ca84-411d-a203-63bc6558e79f"
-					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Library:C0402")
 		(at 88.9 127 0)
 		(unit 1)
@@ -15819,6 +15753,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 246.38 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ca38eab-016b-4042-996f-35ed64fb6936")
+		(property "Reference" "#PWR032"
+			(at 246.38 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 246.38 87.376 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd766238-21ef-403a-a85a-92422255be58")
+		)
+		(instances
+			(project "HC32F460JEUA_robot_controller"
+				(path "/e4743b35-ca84-411d-a203-63bc6558e79f"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Library:C0402")
 		(at 58.42 74.93 0)
 		(unit 1)
@@ -15901,7 +15912,7 @@
 	)
 	(symbol
 		(lib_id "Library:R0402")
-		(at 262.89 106.68 0)
+		(at 260.35 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15911,7 +15922,7 @@
 		(dnp no)
 		(uuid "414d2cb8-19fc-42b4-aa6b-456172a31a2a")
 		(property "Reference" "R3"
-			(at 260.858 107.696 90)
+			(at 258.318 110.236 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15922,7 +15933,7 @@
 			)
 		)
 		(property "Value" "120"
-			(at 262.89 108.712 90)
+			(at 260.35 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15933,7 +15944,7 @@
 			)
 		)
 		(property "Footprint" "Library:R_0402_1005Metric"
-			(at 261.112 106.68 90)
+			(at 258.572 109.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15944,7 +15955,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 106.68 0)
+			(at 260.35 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15955,7 +15966,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 262.89 106.68 0)
+			(at 260.35 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16213,7 +16224,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 212.09 116.84 0)
+		(at 196.85 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16224,7 +16235,7 @@
 		(fields_autoplaced yes)
 		(uuid "46967b09-3018-4e2a-9c3a-c47c125e4899")
 		(property "Reference" "#PWR01"
-			(at 212.09 120.65 0)
+			(at 196.85 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16235,7 +16246,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 212.09 111.76 0)
+			(at 196.85 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16245,7 +16256,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 116.84 0)
+			(at 196.85 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16256,7 +16267,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 116.84 0)
+			(at 196.85 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16267,7 +16278,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 212.09 116.84 0)
+			(at 196.85 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16368,7 +16379,7 @@
 	)
 	(symbol
 		(lib_id "Library:C0402")
-		(at 229.87 113.03 0)
+		(at 229.87 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16378,7 +16389,7 @@
 		(dnp no)
 		(uuid "5d34603b-5900-4b3e-b31f-da061b7fc576")
 		(property "Reference" "C9"
-			(at 229.616 115.062 0)
+			(at 229.616 117.602 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16389,7 +16400,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 229.616 110.744 0)
+			(at 229.616 113.284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16400,7 +16411,7 @@
 			)
 		)
 		(property "Footprint" "Library:C_0402_1005Metric"
-			(at 230.8352 116.84 0)
+			(at 230.8352 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16411,7 +16422,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 113.03 0)
+			(at 229.87 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16422,7 +16433,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 229.87 113.03 0)
+			(at 229.87 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16449,7 +16460,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 234.95 116.84 0)
+		(at 236.22 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16459,7 +16470,7 @@
 		(dnp no)
 		(uuid "5d6ec30d-f1ec-45d9-acb4-5fb7da46dbbd")
 		(property "Reference" "#PWR025"
-			(at 234.95 123.19 0)
+			(at 236.22 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16470,7 +16481,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 120.396 0)
+			(at 236.22 116.586 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16480,7 +16491,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 116.84 0)
+			(at 236.22 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16491,7 +16502,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 116.84 0)
+			(at 236.22 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16502,7 +16513,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 234.95 116.84 0)
+			(at 236.22 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16603,7 +16614,7 @@
 	)
 	(symbol
 		(lib_id "Library:TPS54335ADRCR")
-		(at 57.15 160.02 0)
+		(at 53.34 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16613,7 +16624,7 @@
 		(dnp no)
 		(uuid "6019003f-f1eb-4aa5-bf7f-39152dc8fe51")
 		(property "Reference" "U2"
-			(at 70.104 152.654 0)
+			(at 66.294 157.734 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16623,7 +16634,7 @@
 			)
 		)
 		(property "Value" "TPS54335ADRCR"
-			(at 70.358 154.686 0)
+			(at 66.548 159.766 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16633,7 +16644,7 @@
 			)
 		)
 		(property "Footprint" "Library:VSON-10_L3.0-W3.0-P0.50-TL-EP"
-			(at 69.85 177.8 0)
+			(at 66.04 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16644,7 +16655,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/DC-DC-Converters_Texas-Instruments-Texas-Instruments-TPS54335ADRCR_C473400.html"
-			(at 69.85 180.34 0)
+			(at 66.04 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16655,7 +16666,7 @@
 			)
 		)
 		(property "Description" "TPS54335ADRCR"
-			(at 57.15 160.02 0)
+			(at 53.34 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16666,7 +16677,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 69.85 182.88 0)
+			(at 66.04 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16677,7 +16688,7 @@
 			)
 		)
 		(property "LCSC Part" "C473400"
-			(at 69.85 185.42 0)
+			(at 66.04 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16731,7 +16742,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 21.59 153.67 0)
+		(at 36.83 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16741,7 +16752,7 @@
 		(dnp no)
 		(uuid "6019ad63-c8ba-4186-a55a-4a050ccd72ad")
 		(property "Reference" "#PWR031"
-			(at 21.59 157.48 0)
+			(at 36.83 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16752,7 +16763,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 21.59 149.86 0)
+			(at 36.83 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16762,7 +16773,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 21.59 153.67 0)
+			(at 36.83 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16773,7 +16784,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 153.67 0)
+			(at 36.83 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16784,7 +16795,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 21.59 153.67 0)
+			(at 36.83 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17026,7 +17037,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 276.86 116.84 0)
+		(at 275.59 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17036,7 +17047,7 @@
 		(dnp no)
 		(uuid "7b22644c-296c-411d-9436-c808fd83f7a8")
 		(property "Reference" "#PWR018"
-			(at 276.86 123.19 0)
+			(at 275.59 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17047,7 +17058,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 276.86 120.396 0)
+			(at 275.59 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17057,7 +17068,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 276.86 116.84 0)
+			(at 275.59 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17068,7 +17079,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 276.86 116.84 0)
+			(at 275.59 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17079,7 +17090,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 276.86 116.84 0)
+			(at 275.59 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17435,7 +17446,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 247.65 95.25 0)
+		(at 246.38 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17445,7 +17456,7 @@
 		(dnp no)
 		(uuid "8d8b6411-30a3-4450-b53a-0edb833093c5")
 		(property "Reference" "#PWR020"
-			(at 247.65 99.06 0)
+			(at 246.38 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17456,7 +17467,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 247.142 91.44 0)
+			(at 245.872 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17466,7 +17477,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 95.25 0)
+			(at 246.38 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17477,7 +17488,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 95.25 0)
+			(at 246.38 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17488,7 +17499,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 247.65 95.25 0)
+			(at 246.38 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17512,7 +17523,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 229.87 116.84 0)
+		(at 229.87 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17522,7 +17533,7 @@
 		(dnp no)
 		(uuid "8dbda89a-6786-43ed-a430-d5f4455165cb")
 		(property "Reference" "#PWR026"
-			(at 229.87 123.19 0)
+			(at 229.87 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17533,7 +17544,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 229.87 120.396 0)
+			(at 229.87 122.936 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17543,7 +17554,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 116.84 0)
+			(at 229.87 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17554,7 +17565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 116.84 0)
+			(at 229.87 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17565,7 +17576,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 229.87 116.84 0)
+			(at 229.87 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17743,7 +17754,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 229.87 109.22 0)
+		(at 229.87 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17753,7 +17764,7 @@
 		(dnp no)
 		(uuid "a2368125-d611-4d54-9a07-5227ff9d51e2")
 		(property "Reference" "#PWR010"
-			(at 229.87 113.03 0)
+			(at 229.87 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17764,7 +17775,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 226.314 106.426 0)
+			(at 226.06 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17774,7 +17785,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 109.22 0)
+			(at 229.87 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17785,7 +17796,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 109.22 0)
+			(at 229.87 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17796,7 +17807,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 229.87 109.22 0)
+			(at 229.87 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17901,7 +17912,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 236.22 95.25 0)
+		(at 234.95 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17911,7 +17922,7 @@
 		(dnp no)
 		(uuid "ae0e7f60-be1e-425c-ae3d-62711ab2fef3")
 		(property "Reference" "#PWR024"
-			(at 236.22 101.6 0)
+			(at 234.95 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17922,7 +17933,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 232.41 97.028 0)
+			(at 231.14 102.108 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17932,7 +17943,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.22 95.25 0)
+			(at 234.95 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17943,7 +17954,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 95.25 0)
+			(at 234.95 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17954,7 +17965,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 236.22 95.25 0)
+			(at 234.95 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17971,6 +17982,111 @@
 			(project "HC32F460JEUA_robot_controller"
 				(path "/e4743b35-ca84-411d-a203-63bc6558e79f"
 					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "TJA1051TK-3_1")
+		(lib_id "Library:TJA1051TK-3")
+		(at 246.38 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b6210d8f-afb9-493b-8c6a-241cb58bba45")
+		(property "Reference" "U6"
+			(at 248.5233 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TJA1051TK-3"
+			(at 248.5233 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Library:HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
+			(at 246.38 130.048 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/TJA1051.pdf"
+			(at 246.38 134.112 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "High-Speed CAN Transceiver, separate VIO, silent mode, VSON-8 (DFN-8)"
+			(at 246.38 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "2799c1be-133d-4c97-b42a-3df66a9838e2")
+		)
+		(pin "8"
+			(uuid "58d74317-1fe3-4d9b-849c-9ffa49a6151c")
+		)
+		(pin "2"
+			(uuid "146a0422-f489-43ce-91ca-f4103dbd11e1")
+		)
+		(pin "3"
+			(uuid "bf59bfa7-42be-472f-af71-24f88f8d41e7")
+		)
+		(pin "6"
+			(uuid "925516de-598f-4581-8bc2-d6f5d3f13dbd")
+		)
+		(pin "5"
+			(uuid "3dbad8a3-be30-4236-8efd-5273a6f4c628")
+		)
+		(pin "9"
+			(uuid "cf2323d9-477c-4d95-a73d-7b6eaada7ffc")
+		)
+		(pin "4"
+			(uuid "40cbb68a-437a-41ec-b267-fb7066afa0f5")
+		)
+		(pin "1"
+			(uuid "72027a6b-fcfe-41be-a2a9-6e9ccd649f6a")
+		)
+		(instances
+			(project "HC32F460JEUA_robot_controller"
+				(path "/e4743b35-ca84-411d-a203-63bc6558e79f"
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -18499,7 +18615,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 247.65 116.84 0)
+		(at 246.38 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18509,7 +18625,7 @@
 		(dnp no)
 		(uuid "cc69b96d-5c49-4537-b252-1ae5aa08af11")
 		(property "Reference" "#PWR019"
-			(at 247.65 123.19 0)
+			(at 246.38 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18520,7 +18636,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 247.65 120.396 0)
+			(at 246.38 120.396 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18530,7 +18646,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 116.84 0)
+			(at 246.38 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18541,7 +18657,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 116.84 0)
+			(at 246.38 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18552,7 +18668,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 116.84 0)
+			(at 246.38 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18576,7 +18692,7 @@
 	)
 	(symbol
 		(lib_id "Library:C0402")
-		(at 240.03 95.25 270)
+		(at 238.76 100.33 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18586,7 +18702,7 @@
 		(dnp no)
 		(uuid "d001d47c-e486-4535-b749-464ab87ac70d")
 		(property "Reference" "C8"
-			(at 244.094 93.726 90)
+			(at 242.824 98.806 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18597,7 +18713,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 246.126 96.52 90)
+			(at 244.856 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18608,7 +18724,7 @@
 			)
 		)
 		(property "Footprint" "Library:C_0402_1005Metric"
-			(at 236.22 96.2152 0)
+			(at 234.95 101.2952 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18619,7 +18735,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 95.25 0)
+			(at 238.76 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18630,7 +18746,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 240.03 95.25 0)
+			(at 238.76 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19737,248 +19853,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Library:HC32F460JEUA-QFN48TR")
-		(at 204.47 20.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f362e9b1-4292-4ae5-9855-f2f74070e2a0")
-		(property "Reference" "U1"
-			(at 236.22 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "HC32F460JEUA-QFN48TR"
-			(at 237.744 35.052 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Library:QFN-48_L5.0-W5.0-P0.35-TL-EP3.7"
-			(at 236.22 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Other-Processors-and-Microcontrollers-MCUs_HDSC-HC32F460JEUA-QFN48TR_C784657.html"
-			(at 236.22 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "HC32F460JEUA-QFN48TR"
-			(at 238.76 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "XHSC(小华)"
-			(at 236.22 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C784657"
-			(at 236.22 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "18"
-			(uuid "72b53ce8-3747-47c8-8759-db349cd44df5")
-		)
-		(pin "13"
-			(uuid "d39c0833-bd98-4e5a-a64b-18bb04ffd8ad")
-		)
-		(pin "8"
-			(uuid "a1c90611-6101-4612-80e2-462152445fd5")
-		)
-		(pin "9"
-			(uuid "3f53a82b-3ef1-457f-977a-83d0ab7ae2f9")
-		)
-		(pin "12"
-			(uuid "c07f1a32-4950-488f-8643-6cb9e0c92222")
-		)
-		(pin "5"
-			(uuid "723001c7-9804-4905-ac19-a6aa26839cdd")
-		)
-		(pin "1"
-			(uuid "a4abd75f-4f79-4737-a2f7-04623d8b84ba")
-		)
-		(pin "4"
-			(uuid "7295f67c-328a-46f8-999c-0d3e3296f6dd")
-		)
-		(pin "17"
-			(uuid "025e8248-c18a-4b80-b1ac-3f79315b84b1")
-		)
-		(pin "14"
-			(uuid "0a29087e-c212-45b9-84fa-bbfcf0c84e03")
-		)
-		(pin "3"
-			(uuid "6feff01f-aeba-48e9-bba1-4405741e690e")
-		)
-		(pin "10"
-			(uuid "bbbe95f0-dc48-49ee-96dd-45be7ad973e9")
-		)
-		(pin "11"
-			(uuid "92468d9e-b550-4167-942e-155ef6930cd5")
-		)
-		(pin "7"
-			(uuid "9ce26c75-2373-4111-a8ca-12320fd1da96")
-		)
-		(pin "6"
-			(uuid "501ce51f-1bab-49ce-87da-4749313eee9a")
-		)
-		(pin "16"
-			(uuid "6f7833f7-f9f0-4037-b1d9-0b2ea357e105")
-		)
-		(pin "2"
-			(uuid "58d6ca69-7c68-4d8d-a44f-825eaff3d219")
-		)
-		(pin "15"
-			(uuid "bff02455-f144-47f7-a74b-259a7e9228ad")
-		)
-		(pin "19"
-			(uuid "1ddf6c77-8bfd-46ed-a897-ee3a3bcbb567")
-		)
-		(pin "24"
-			(uuid "48384bbd-6101-4a10-b445-401d9253ece8")
-		)
-		(pin "45"
-			(uuid "b0fe582f-42e4-40b0-88ad-b3bfe9839cc7")
-		)
-		(pin "42"
-			(uuid "1764d342-8b50-42cb-b865-2eabb1d7ee5f")
-		)
-		(pin "43"
-			(uuid "e9a069f7-dc77-49a0-9621-5dcbde6f37fd")
-		)
-		(pin "44"
-			(uuid "6d4fc8ca-00d9-4967-b1bb-cd4b25c1a07c")
-		)
-		(pin "48"
-			(uuid "0420b4bd-1dc9-4bb9-a058-ab4b24827b8b")
-		)
-		(pin "39"
-			(uuid "50a47b6a-c7bf-487b-9807-1f810fc09d56")
-		)
-		(pin "27"
-			(uuid "2e840351-0dc9-4286-b70f-c4b4c3af1b0f")
-		)
-		(pin "30"
-			(uuid "120f2475-f9d2-4e6c-ab62-9fd4d822795f")
-		)
-		(pin "33"
-			(uuid "8bbc4b80-0130-4430-8fc4-fc13d60adf08")
-		)
-		(pin "36"
-			(uuid "7961d03f-70f6-4e50-b141-f237646f6318")
-		)
-		(pin "31"
-			(uuid "f3476c2b-0d65-4caa-870b-02ea1fbe5433")
-		)
-		(pin "40"
-			(uuid "07b2dcac-2eb9-4f74-92d4-c8c65c3a3f2e")
-		)
-		(pin "20"
-			(uuid "614fbc83-489b-4a89-9f5b-6301b2ecdd21")
-		)
-		(pin "21"
-			(uuid "7cbf4e4d-8d18-4a22-9d88-20adc1764b5d")
-		)
-		(pin "35"
-			(uuid "c665a7d1-35d1-4aba-b2f6-162ac68dacac")
-		)
-		(pin "25"
-			(uuid "9060fa6f-a5f7-47e1-ae7d-5d810618d488")
-		)
-		(pin "32"
-			(uuid "44299322-12d4-412c-bdfd-08da77aadbda")
-		)
-		(pin "41"
-			(uuid "5a19d888-27c9-4ebc-abee-cfcd22faaaae")
-		)
-		(pin "47"
-			(uuid "7fa4f5a1-5ebe-499c-942d-b8d90b9b0945")
-		)
-		(pin "22"
-			(uuid "293e9687-104a-4c51-bb4a-eb65551a4e2e")
-		)
-		(pin "49"
-			(uuid "3eb30d37-742f-4b58-baf3-6b377d6a66bf")
-		)
-		(pin "29"
-			(uuid "472159a4-a424-4195-9c54-cbdd13d29c4e")
-		)
-		(pin "28"
-			(uuid "2d87d33f-f6f8-401d-97bd-72f569bf06ed")
-		)
-		(pin "37"
-			(uuid "19513f9f-0114-451e-aaab-8f234b059b81")
-		)
-		(pin "34"
-			(uuid "2bc2686e-1948-43d6-a742-e8d0fb429fde")
-		)
-		(pin "38"
-			(uuid "beeb1f55-a2c0-4f55-8a30-b25fbb616cea")
-		)
-		(pin "26"
-			(uuid "d8235d1e-7334-4a0b-b2d7-c5c87da4af0a")
-		)
-		(pin "46"
-			(uuid "f338aab0-9010-40e5-9dd3-0f572092aba4")
-		)
-		(pin "23"
-			(uuid "10a322af-bd2f-43e1-ab9a-693e5d7020bb")
-		)
-		(instances
-			(project "HC32F460JEUA_robot_controller"
-				(path "/e4743b35-ca84-411d-a203-63bc6558e79f"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 16.51 138.43 0)
 		(unit 1)
@@ -20050,6 +19924,248 @@
 			(project "HC32F460JEUA_robot_controller"
 				(path "/e4743b35-ca84-411d-a203-63bc6558e79f"
 					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Library:HC32F460JEUA-QFN48TR")
+		(at 246.38 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe05da74-fe82-4c15-8bcb-3f60e4568e8b")
+		(property "Reference" "U1"
+			(at 246.38 13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HC32F460JEUA-QFN48TR"
+			(at 246.38 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Library:QFN-48_L5.0-W5.0-P0.35-TL-EP3.7"
+			(at 246.38 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Other-Processors-and-Microcontrollers-MCUs_HDSC-HC32F460JEUA-QFN48TR_C784657.html"
+			(at 246.38 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "HC32F460JEUA-QFN48TR"
+			(at 247.142 20.828 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XHSC(小华)"
+			(at 246.38 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C784657"
+			(at 246.38 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "19"
+			(uuid "8537bcaf-f7b7-485a-b7af-59ed70c3b86e")
+		)
+		(pin "15"
+			(uuid "45a9fbbd-ed2d-446f-9a6b-2b0312bfa91a")
+		)
+		(pin "1"
+			(uuid "96b3e751-ac9b-453f-875d-311938352ad6")
+		)
+		(pin "2"
+			(uuid "a830e159-de03-4729-b5be-f8f1419f952e")
+		)
+		(pin "20"
+			(uuid "408e75af-219e-483c-bdc3-4f3491f699eb")
+		)
+		(pin "11"
+			(uuid "6d2d40e8-db4b-4b90-a014-e1673f312ca9")
+		)
+		(pin "4"
+			(uuid "c33bd7e5-e038-4431-9e3a-788d0619668e")
+		)
+		(pin "3"
+			(uuid "162bab06-58c5-4706-81b3-8460638cd612")
+		)
+		(pin "14"
+			(uuid "b386acf0-f4ed-47e9-9c3b-9fcb7f8e4d23")
+		)
+		(pin "12"
+			(uuid "7581b045-b780-4f85-b3dd-53094776008b")
+		)
+		(pin "18"
+			(uuid "96eca2ec-ee8a-4bde-9480-ac636bf35b57")
+		)
+		(pin "16"
+			(uuid "5252641c-547d-4ac7-a813-78e0d40c733a")
+		)
+		(pin "17"
+			(uuid "a9257c0d-6db8-441c-aaf7-0f126caeb272")
+		)
+		(pin "7"
+			(uuid "b4c48767-09ae-4885-84e6-4415086c2ce1")
+		)
+		(pin "5"
+			(uuid "09caf9b9-c617-459c-8827-2904e74e0933")
+		)
+		(pin "13"
+			(uuid "86867ee0-3fcb-4e61-8453-1e9d6c9fb822")
+		)
+		(pin "10"
+			(uuid "f3b1d82e-dfdc-40d4-be25-5034ac344524")
+		)
+		(pin "6"
+			(uuid "47a47575-70f6-4611-9392-162275072515")
+		)
+		(pin "8"
+			(uuid "c0f66fad-33f5-49c1-87f0-97d8a4405345")
+		)
+		(pin "9"
+			(uuid "51a61da5-435d-46ea-8ef6-bb90e59fa972")
+		)
+		(pin "24"
+			(uuid "22de647c-6384-43eb-a21c-4ff5c6b75d50")
+		)
+		(pin "34"
+			(uuid "5ccf33a3-1c14-4963-8ee5-3d875a7a74a5")
+		)
+		(pin "37"
+			(uuid "fafc0922-39a5-4462-a358-ea4476c9398d")
+		)
+		(pin "40"
+			(uuid "b5af3594-79f3-4d0b-a24d-d1ce16530b12")
+		)
+		(pin "26"
+			(uuid "4bffc1a7-e2d6-490a-8d56-9f05bb409be3")
+		)
+		(pin "39"
+			(uuid "cb815ae4-10b7-4e88-8ffb-5e28da2208ef")
+		)
+		(pin "43"
+			(uuid "198b34a7-5063-46d8-af0a-6bb4486d7d6f")
+		)
+		(pin "32"
+			(uuid "a7270cd4-53a3-44d1-a1bc-62276257b48c")
+		)
+		(pin "47"
+			(uuid "6361aac4-e88c-4351-83e3-39c3360897e7")
+		)
+		(pin "49"
+			(uuid "9cc08e35-eb3e-4c8d-b961-602d735c41d7")
+		)
+		(pin "46"
+			(uuid "9c4c7a7d-5b8c-404e-b3da-ccc8f5a1ee98")
+		)
+		(pin "45"
+			(uuid "37827121-eef4-4193-abc4-ba2a5916f48b")
+		)
+		(pin "27"
+			(uuid "b7da156f-397b-4e5a-83a5-ea6dc66075af")
+		)
+		(pin "21"
+			(uuid "c434637b-9821-405b-85ad-3ef837c36b88")
+		)
+		(pin "36"
+			(uuid "9c3cb539-02c6-4b3f-a4a7-2748452e149e")
+		)
+		(pin "38"
+			(uuid "52a7c34e-ce4e-4551-bb5e-074cd8c58747")
+		)
+		(pin "30"
+			(uuid "ffbf4f3f-bde6-4a41-be73-128dacdef273")
+		)
+		(pin "42"
+			(uuid "73ec9c87-89da-48ef-a9f9-33db7843a219")
+		)
+		(pin "29"
+			(uuid "6e99b275-73a7-4014-84f1-0a5f1c429ed9")
+		)
+		(pin "33"
+			(uuid "6a3fc921-b53f-4c0c-8735-ab8458c4ce12")
+		)
+		(pin "25"
+			(uuid "a19ae214-4ae0-4320-8f75-af0f3f025c77")
+		)
+		(pin "31"
+			(uuid "4dc142c5-8772-49f7-8dcd-5f2768cdc7a4")
+		)
+		(pin "22"
+			(uuid "f33a4879-4fad-402d-9c3e-fd75c54e4a9b")
+		)
+		(pin "35"
+			(uuid "a6f0d045-92ba-41da-b680-6fca597fe4ce")
+		)
+		(pin "48"
+			(uuid "da273f98-607c-4528-9cec-452724951b61")
+		)
+		(pin "23"
+			(uuid "6e292790-8f18-47bb-9129-dc1894dbc502")
+		)
+		(pin "41"
+			(uuid "945b042c-1d74-4e02-9c5c-aa581bc76c37")
+		)
+		(pin "28"
+			(uuid "dd4d2eac-743c-49a1-b072-4e3e8b31bc99")
+		)
+		(pin "44"
+			(uuid "4cdc7681-aa90-4e73-b5f9-23da12cc217a")
+		)
+		(instances
+			(project "HC32F460JEUA_robot_controller"
+				(path "/e4743b35-ca84-411d-a203-63bc6558e79f"
+					(reference "U1")
 					(unit 1)
 				)
 			)
