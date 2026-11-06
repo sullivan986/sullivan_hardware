@@ -3,11 +3,11 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "WAFER-GH1.25-2PWB")
 	(property "Reference" "REF**"
-		(at -1.5 -3.5 0)
+		(at 0 -5.45 0)
 		(layer "F.Fab")
-		(uuid "91723708-ad9a-492c-892a-536875fade83")
+		(hide yes)
+		(uuid "f65c0276-e485-4a53-a69e-126b512ad6ef")
 		(effects
 			(font
 				(size 1 1)
@@ -16,9 +16,9 @@
 		)
 	)
 	(property "Value" "CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB"
-		(at 0 2.03403 0)
+		(at 0 5.45 0)
 		(layer "F.Fab")
-		(uuid "01e91cd1-5f56-460c-bb9f-0f47cf2274f4")
+		(uuid "0f5330f4-e8cc-4963-8b2d-8f4828898d8a")
 		(effects
 			(font
 				(size 1 1)
@@ -30,7 +30,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d98c1c16-afc2-42f0-a563-42cb070ab25f")
+		(uuid "7552758b-f8d1-4eb7-9b39-d1af80248d80")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,18 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e07df38c-bb99-4e69-b100-c1d0e8c85414")
+		(uuid "a890e76f-9496-4fc2-9a8a-b85cd45a4496")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C3029377"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4574da61-a5a8-4dc8-a110-77991c1c5002")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -51,108 +62,60 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
-		(center -1.55 -1.9)
-		(end -1.43 -1.9)
+		(center -1.54 -1.46)
+		(end -1.41 -1.46)
 		(stroke
 			(width 0.25)
 			(type solid)
 		)
 		(fill no)
-		(layer "Dwgs.User")
-		(uuid "6d25ac5a-f9d0-4b56-93f4-1d5f9b37ba0d")
+		(layer "Cmts.User")
+		(uuid "e3508fda-c651-4fd6-aedc-e912976cd354")
 	)
 	(fp_line
-		(start -2.89 -1.29)
-		(end 2.86 -1.29)
+		(start -2.88 -0.85)
+		(end 2.87 -0.85)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "3f5329ca-3899-4eba-adf7-327741a9d4f9")
+		(uuid "bceb8d9f-289c-4e7c-83e2-830a10fa9181")
 	)
 	(fp_line
-		(start -2.89 2.76)
-		(end -2.89 -1.29)
+		(start -2.88 3.2)
+		(end -2.88 -0.85)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "8db4b493-828f-477d-9032-1fbf34e0ff94")
+		(uuid "0fedada9-acd7-42a6-af3f-36b2ba182261")
 	)
 	(fp_line
-		(start 2.86 -1.29)
-		(end 2.86 2.76)
+		(start 2.87 -0.85)
+		(end 2.87 3.2)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "89e51409-f36f-4113-8f7b-c5f8801b243d")
+		(uuid "47048cca-3d57-4f88-a1d4-f555255bf7f0")
 	)
 	(fp_line
-		(start 2.86 2.76)
-		(end -2.89 2.76)
+		(start 2.87 3.2)
+		(end -2.88 3.2)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "92182697-09ce-40f1-9476-2e45b951d503")
-	)
-	(fp_poly
-		(pts
-			(xy -2.59 0.01) (xy -2.39 0.01) (xy -2.39 2.01) (xy -2.59 2.01) (xy -2.59 0.01)
-		)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(fill yes)
-		(layer "F.Fab")
-		(uuid "c023d1fc-1906-43f9-b296-c59f23416073")
-	)
-	(fp_poly
-		(pts
-			(xy -0.74 -2.24) (xy -0.54 -2.24) (xy -0.54 -1.24) (xy -0.74 -1.24) (xy -0.74 -2.24)
-		)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(fill yes)
-		(layer "F.Fab")
-		(uuid "427f0323-e4de-4aa0-953e-e173d94a8ae1")
-	)
-	(fp_poly
-		(pts
-			(xy 0.51 -2.24) (xy 0.71 -2.24) (xy 0.71 -1.24) (xy 0.51 -1.24) (xy 0.51 -2.24)
-		)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(fill yes)
-		(layer "F.Fab")
-		(uuid "83e7b04d-dfb5-4bcf-ae4f-6ae01a0ff310")
-	)
-	(fp_poly
-		(pts
-			(xy 2.36 0.01) (xy 2.56 0.01) (xy 2.56 2.01) (xy 2.36 2.01) (xy 2.36 0.01)
-		)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(fill yes)
-		(layer "F.Fab")
-		(uuid "7374cee8-f7d8-4b54-9eff-634b47c77522")
+		(uuid "3c452beb-596a-471b-b565-42f68f8827b7")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "5a42c1b6-2445-4111-a1b0-e3ee0f7efcf0")
+		(uuid "a922ff8b-e5d1-475f-b62b-53328194064e")
 		(effects
 			(font
 				(size 1 1)
@@ -161,33 +124,33 @@
 		)
 	)
 	(pad "1" smd rect
-		(at -0.64 -1.89)
-		(size 0.59 1.69)
+		(at -0.62 -1.45)
+		(size 0.6 1.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "87e295ac-0119-41fb-9477-ddfbd3dbc1bc")
+		(uuid "87aec230-a40a-47fe-b36a-28b99193d9f0")
 	)
 	(pad "2" smd rect
-		(at 0.61 -1.89)
-		(size 0.59 1.69)
+		(at 0.62 -1.45)
+		(size 0.6 1.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "b894785e-21d7-4b93-b5e0-f9cbf05259b0")
+		(uuid "762eb6c4-c6cf-44a7-b143-737bdc28f711")
 	)
 	(pad "3" smd rect
-		(at -2.49 1.01)
-		(size 0.99 2.79)
+		(at -2.47 1.45)
+		(size 1 2.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "9544c034-330c-4ca3-af34-d7a09087a6d7")
+		(uuid "8a10f6b2-8f50-4c81-8ec7-d3925b359d6d")
 	)
 	(pad "4" smd rect
-		(at 2.46 1.01)
-		(size 0.99 2.79)
+		(at 2.48 1.45)
+		(size 1 2.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "196982cb-12f7-4035-bdad-db7dc98f3ec7")
+		(uuid "4fd166cb-c7d7-4067-86f8-63b83ca3dfb7")
 	)
 	(embedded_fonts no)
 	(embedded_files
 		(file
-			(name "f68f7aec1ff84494a78bc5b0e35a402f.step")
+			(name "CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB.step")
 			(type model)
 			(data |KLUv/aD5IRgAvFsCGlX7aDZAb5Llw6OqAIzWYRKLzrOOoih1Lgius/Msmjy4mb//jK25bat2VCll
 				SkmmMpClMSk/j0UfYwI7CPsF8AW/VDjkr8hSlqjk9ajYGSTmbKytx7MSQbNSyBPJdKYM2YNKViQT
@@ -3442,9 +3405,9 @@
 			(checksum "B98494F129012337F1DC4FF3F5BE8A2D")
 		)
 	)
-	(model "kicad-embed://f68f7aec1ff84494a78bc5b0e35a402f.step"
+	(model "kicad-embed://CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB.step"
 		(offset
-			(xyz 0 -0.5 4.4)
+			(xyz 0 -1 4.29)
 		)
 		(scale
 			(xyz 1 1 1)

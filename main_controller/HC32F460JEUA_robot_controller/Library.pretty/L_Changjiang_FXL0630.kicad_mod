@@ -51,7 +51,7 @@
 	)
 	(property "KiLib_Generator" "inductor/SMD"
 		(at 0 0 0)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(hide yes)
 		(uuid "bf1e3895-2e01-4994-994f-c6c485261fcb")
 		(effects

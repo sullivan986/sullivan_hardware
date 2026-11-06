@@ -51,7 +51,7 @@
 	)
 	(property "KiLib_Generator" "package/no_lead"
 		(at 0 0 0)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(hide yes)
 		(uuid "8c1fd4ba-df36-4bc2-80a4-1d6b77f5965b")
 		(effects

@@ -1151,7 +1151,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 31.75 10.16 0)
+			(at 0 35.052 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1161,7 +1161,7 @@
 			)
 		)
 		(property "Value" "HC32F460JEUA-QFN48TR"
-			(at 31.75 -63.5 0)
+			(at -0.762 33.274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1171,7 +1171,7 @@
 			)
 		)
 		(property "Footprint" "Library:QFN-48_L5.0-W5.0-P0.35-TL-EP3.7"
-			(at 31.75 -66.04 0)
+			(at 0 -36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1182,7 +1182,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Other-Processors-and-Microcontrollers-MCUs_HDSC-HC32F460JEUA-QFN48TR_C784657.html"
-			(at 31.75 -68.58 0)
+			(at 0 -39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1193,7 +1193,7 @@
 			)
 		)
 		(property "Description" "HC32F460JEUA-QFN48TR"
-			(at 34.29 -2.54 0)
+			(at 0.762 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1204,7 +1204,7 @@
 			)
 		)
 		(property "Manufacturer" "XHSC(小华)"
-			(at 31.75 -71.12 0)
+			(at 0 -41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1215,7 +1215,7 @@
 			)
 		)
 		(property "LCSC Part" "C784657"
-			(at 31.75 -73.66 0)
+			(at 0 -44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1227,8 +1227,8 @@
 		)
 		(symbol "HC32F460JEUA-QFN48TR_1_1"
 			(rectangle
-				(start 2.54 2.54)
-				(end 60.96 -60.96)
+				(start -19.05 31.75)
+				(end 19.05 -31.75)
 				(stroke
 					(width 0.254)
 					(type solid)
@@ -1238,7 +1238,7 @@
 				)
 			)
 			(circle
-				(center 3.81 1.27)
+				(center -17.78 30.48)
 				(radius 0.38)
 				(stroke
 					(width 0.254)
@@ -1249,7 +1249,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 0 0)
+				(at -21.59 29.21 0)
 				(length 2.54)
 				(name "PH2"
 					(effects
@@ -1267,7 +1267,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -2.54 0)
+				(at -21.59 26.67 0)
 				(length 2.54)
 				(name "PC13"
 					(effects
@@ -1285,7 +1285,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -5.08 0)
+				(at -21.59 24.13 0)
 				(length 2.54)
 				(name "PC14/XTAL32_OUT"
 					(effects
@@ -1303,7 +1303,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -7.62 0)
+				(at -21.59 21.59 0)
 				(length 2.54)
 				(name "PC15/XTAL32_IN"
 					(effects
@@ -1321,7 +1321,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -10.16 0)
+				(at -21.59 19.05 0)
 				(length 2.54)
 				(name "PH0/XTAL_IN"
 					(effects
@@ -1339,7 +1339,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -12.7 0)
+				(at -21.59 16.51 0)
 				(length 2.54)
 				(name "PH1/XTAL_OUT"
 					(effects
@@ -1357,7 +1357,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -15.24 0)
+				(at -21.59 13.97 0)
 				(length 2.54)
 				(name "NRST"
 					(effects
@@ -1375,7 +1375,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -17.78 0)
+				(at -21.59 11.43 0)
 				(length 2.54)
 				(name "AVSS/VREFL"
 					(effects
@@ -1393,7 +1393,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -20.32 0)
+				(at -21.59 8.89 0)
 				(length 2.54)
 				(name "AVCC/VREFH"
 					(effects
@@ -1411,7 +1411,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -22.86 0)
+				(at -21.59 6.35 0)
 				(length 2.54)
 				(name "PA0/ADC1_IN0"
 					(effects
@@ -1429,7 +1429,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -25.4 0)
+				(at -21.59 3.81 0)
 				(length 2.54)
 				(name "PA1/ADC1_IN1"
 					(effects
@@ -1447,7 +1447,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -27.94 0)
+				(at -21.59 1.27 0)
 				(length 2.54)
 				(name "PA2/ADC1_IN2"
 					(effects
@@ -1465,7 +1465,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -30.48 0)
+				(at -21.59 -1.27 0)
 				(length 2.54)
 				(name "PA3/ADC1_IN3"
 					(effects
@@ -1483,7 +1483,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -33.02 0)
+				(at -21.59 -3.81 0)
 				(length 2.54)
 				(name "PA4/ADC12_IN4"
 					(effects
@@ -1501,7 +1501,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -35.56 0)
+				(at -21.59 -6.35 0)
 				(length 2.54)
 				(name "PA5/ADC12_IN5"
 					(effects
@@ -1519,7 +1519,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -38.1 0)
+				(at -21.59 -8.89 0)
 				(length 2.54)
 				(name "PA6/ADC12_IN6"
 					(effects
@@ -1537,7 +1537,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -40.64 0)
+				(at -21.59 -11.43 0)
 				(length 2.54)
 				(name "PA7/ADC12_IN7"
 					(effects
@@ -1555,7 +1555,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -43.18 0)
+				(at -21.59 -13.97 0)
 				(length 2.54)
 				(name "PB0/ADC12_IN8"
 					(effects
@@ -1573,7 +1573,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -45.72 0)
+				(at -21.59 -16.51 0)
 				(length 2.54)
 				(name "PB1/ADC12_IN9"
 					(effects
@@ -1591,7 +1591,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -48.26 0)
+				(at -21.59 -19.05 0)
 				(length 2.54)
 				(name "PB2/PVD2EXINP"
 					(effects
@@ -1609,7 +1609,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -50.8 0)
+				(at -21.59 -21.59 0)
 				(length 2.54)
 				(name "PB10"
 					(effects
@@ -1627,7 +1627,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -53.34 0)
+				(at -21.59 -24.13 0)
 				(length 2.54)
 				(name "VCAP_1"
 					(effects
@@ -1645,7 +1645,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -55.88 0)
+				(at -21.59 -26.67 0)
 				(length 2.54)
 				(name "VSS"
 					(effects
@@ -1663,7 +1663,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -58.42 0)
+				(at -21.59 -29.21 0)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -1681,7 +1681,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -58.42 180)
+				(at 21.59 -29.21 180)
 				(length 2.54)
 				(name "PB12"
 					(effects
@@ -1699,7 +1699,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -55.88 180)
+				(at 21.59 -26.67 180)
 				(length 2.54)
 				(name "PB13"
 					(effects
@@ -1717,7 +1717,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -53.34 180)
+				(at 21.59 -24.13 180)
 				(length 2.54)
 				(name "PB14"
 					(effects
@@ -1735,7 +1735,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -50.8 180)
+				(at 21.59 -21.59 180)
 				(length 2.54)
 				(name "PB15"
 					(effects
@@ -1753,7 +1753,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -48.26 180)
+				(at 21.59 -19.05 180)
 				(length 2.54)
 				(name "PA8"
 					(effects
@@ -1771,7 +1771,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -45.72 180)
+				(at 21.59 -16.51 180)
 				(length 2.54)
 				(name "PA9/USBFS_VBUS"
 					(effects
@@ -1789,7 +1789,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -43.18 180)
+				(at 21.59 -13.97 180)
 				(length 2.54)
 				(name "PA10/USBFS_ID"
 					(effects
@@ -1807,7 +1807,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -40.64 180)
+				(at 21.59 -11.43 180)
 				(length 2.54)
 				(name "PA11/USBFS_DM"
 					(effects
@@ -1825,7 +1825,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -38.1 180)
+				(at 21.59 -8.89 180)
 				(length 2.54)
 				(name "PA12/USBFS_DP"
 					(effects
@@ -1843,7 +1843,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -35.56 180)
+				(at 21.59 -6.35 180)
 				(length 2.54)
 				(name "PA13/JTMS_SWDIO"
 					(effects
@@ -1861,7 +1861,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -33.02 180)
+				(at 21.59 -3.81 180)
 				(length 2.54)
 				(name "VSS"
 					(effects
@@ -1879,7 +1879,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -30.48 180)
+				(at 21.59 -1.27 180)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -1897,7 +1897,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -27.94 180)
+				(at 21.59 1.27 180)
 				(length 2.54)
 				(name "PA14/JTCK_SWCLK"
 					(effects
@@ -1915,7 +1915,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -25.4 180)
+				(at 21.59 3.81 180)
 				(length 2.54)
 				(name "PA15/JTDI"
 					(effects
@@ -1933,7 +1933,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -22.86 180)
+				(at 21.59 6.35 180)
 				(length 2.54)
 				(name "PB3/JTDO_TRACESWO"
 					(effects
@@ -1951,7 +1951,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -20.32 180)
+				(at 21.59 8.89 180)
 				(length 2.54)
 				(name "PB4/NJTRST"
 					(effects
@@ -1969,7 +1969,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -17.78 180)
+				(at 21.59 11.43 180)
 				(length 2.54)
 				(name "PB5"
 					(effects
@@ -1987,7 +1987,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -15.24 180)
+				(at 21.59 13.97 180)
 				(length 2.54)
 				(name "PB6"
 					(effects
@@ -2005,7 +2005,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -12.7 180)
+				(at 21.59 16.51 180)
 				(length 2.54)
 				(name "PB7"
 					(effects
@@ -2023,7 +2023,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -10.16 180)
+				(at 21.59 19.05 180)
 				(length 2.54)
 				(name "PB11/MD"
 					(effects
@@ -2041,7 +2041,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -7.62 180)
+				(at 21.59 21.59 180)
 				(length 2.54)
 				(name "PB8"
 					(effects
@@ -2059,7 +2059,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -5.08 180)
+				(at 21.59 24.13 180)
 				(length 2.54)
 				(name "PB9"
 					(effects
@@ -2077,7 +2077,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 -2.54 180)
+				(at 21.59 26.67 180)
 				(length 2.54)
 				(name "VSS"
 					(effects
@@ -2095,7 +2095,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 63.5 0 180)
+				(at 21.59 29.21 180)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -2113,7 +2113,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 31.75 5.08 270)
+				(at 0 -34.29 90)
 				(length 2.54)
 				(name "EP"
 					(effects
@@ -4000,7 +4000,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -10.16 8.89 0)
+			(at -0.762 10.922 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4011,7 +4011,7 @@
 			)
 		)
 		(property "Value" "TJA1051TK-3"
-			(at 1.27 8.89 0)
+			(at -5.588 9.144 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4079,8 +4079,8 @@
 		)
 		(symbol "TJA1051TK-3_0_1"
 			(rectangle
-				(start -10.16 7.62)
-				(end 10.16 -7.62)
+				(start -7.62 5.08)
+				(end 7.62 -5.08)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -4092,7 +4092,7 @@
 		)
 		(symbol "TJA1051TK-3_1_1"
 			(pin input line
-				(at -12.7 5.08 0)
+				(at -10.16 3.81 0)
 				(length 2.54)
 				(name "TXD"
 					(effects
@@ -4110,7 +4110,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -10.16 90)
+				(at 0 -7.62 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -4128,7 +4128,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 10.16 270)
+				(at 0 7.62 270)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -4146,7 +4146,7 @@
 				)
 			)
 			(pin output line
-				(at -12.7 2.54 0)
+				(at -10.16 1.27 0)
 				(length 2.54)
 				(name "RXD"
 					(effects
@@ -4164,7 +4164,7 @@
 				)
 			)
 			(pin power_in line
-				(at -12.7 -2.54 0)
+				(at -10.16 -1.27 0)
 				(length 2.54)
 				(name "VIO"
 					(effects
@@ -4182,7 +4182,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 12.7 -2.54 180)
+				(at 10.16 -1.27 180)
 				(length 2.54)
 				(name "CANL"
 					(effects
@@ -4200,7 +4200,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 12.7 2.54 180)
+				(at 10.16 1.27 180)
 				(length 2.54)
 				(name "CANH"
 					(effects
@@ -4218,7 +4218,7 @@
 				)
 			)
 			(pin input line
-				(at -12.7 -5.08 0)
+				(at -10.16 -3.81 0)
 				(length 2.54)
 				(name "S"
 					(effects
@@ -4236,7 +4236,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -10.16 90)
+				(at 0 -7.62 90)
 				(length 2.54)
 				(hide yes)
 				(name "GND"
@@ -4900,6 +4900,422 @@
 					)
 				)
 				(number "B8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "WAFER-GH1.25-2PWB"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "CN"
+			(at 0 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WAFER-GH1.25-2PWB"
+			(at 0 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Library:CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB"
+			(at 0 -13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C3029377.pdf"
+			(at 0 -16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XUNPU(讯普)"
+			(at 0 -19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "WAFER-GH1.25-2PWB"
+			(at 0 -21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C3029377"
+			(at 0 -24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Wire To Board / Wire To Wire Connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "WAFER-GH1.25-2PWB_0_1"
+			(rectangle
+				(start -2.54 3.81)
+				(end 5.08 -3.81)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(circle
+				(center -1.27 2.54)
+				(radius 0.38)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 1.27 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -1.27 0)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -6.35 90)
+				(length 2.54)
+				(name "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 6.35 270)
+				(length 2.54)
+				(name "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "WAFER-GH1.25-4PWB"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -2.794 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WAFER-GH1.25-4PWB"
+			(at 0.254 -13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Library:CONN-SMD_4P-P1.25_XUNPU_WAFER-GH1.25-4PWB"
+			(at -2.54 -16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "WAFER-GH1.25-4PWB"
+			(at -2.54 -16.002 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XUNPU(讯普)"
+			(at -2.54 -19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C3029379"
+			(at -2.54 -21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "WAFER-GH1.25-4PWB_1_1"
+			(rectangle
+				(start -3.81 5.08)
+				(end 2.54 -5.08)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(circle
+				(center -1.27 3.81)
+				(radius 0.38)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -6.35 3.81 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 1.27 0)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -1.27 0)
+				(length 2.54)
+				(name "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -3.81 0)
+				(length 2.54)
+				(name "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 1.27 -7.62 90)
+				(length 2.54)
+				(name "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 1.27 7.62 270)
+				(length 2.54)
+				(name "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)

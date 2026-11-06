@@ -51,7 +51,7 @@
 	)
 	(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 		(at 0 0 0)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(hide yes)
 		(uuid "deee273f-5ca9-4388-beb9-9dc5672e4987")
 		(effects
