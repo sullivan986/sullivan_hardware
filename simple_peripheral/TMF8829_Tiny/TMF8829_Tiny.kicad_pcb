@@ -1234,7 +1234,7 @@
 				(checksum "B98494F129012337F1DC4FF3F5BE8A2D")
 			)
 		)
-				(model "kicad-embed://CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB.step"
+		(model "kicad-embed://CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB.step"
 			(offset
 				(xyz 0 -1 4.29)
 			)
