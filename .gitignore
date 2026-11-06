@@ -82,3 +82,15 @@ production/
 # ---------------------------------------------------------------------------
 *.3dshapes/
 fabrication-toolkit-options.json
+
+# ---------------------------------------------------------------------------
+# Interactive HTML BOM 插件输出（openscopeproject/InteractiveHtmlBom）
+# 默认写到 <板子目录>/bom/ibom.html，单个自包含 HTML（内含完整 BOM + PCB
+# 数据，200 kB+）。改一次板整个文件重写，diff 毫无意义 —— 同属派生产物，
+# 不进 git。要分享给别人就随 Release 一起打包。
+# ---------------------------------------------------------------------------
+bom/
+ibom.html
+*-ibom.html
+
+temp/
