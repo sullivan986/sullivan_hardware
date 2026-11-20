@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -172,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -203,7 +212,9 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +241,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -674,13 +690,25 @@
         "uuid": "e4743b35-ca84-411d-a203-63bc6558e79f"
       }
     ],
-    "used_designators": "#PWR1-32,C1-15,CN1-2,D1,F1,L1,Q1,R1-8,U1-6,USB1",
+    "used_designators": "#PWR1-44,#PWR46-47,#PWR49-50,#PWR57-60,#PWR75-79,C1-30,C37-47,CN1-4,D1-4,F1,J1-3,L1,L3-4,Q1,R1-16,R22-28,U1-8,USB1-2,Y1-3",
     "variants": []
   },
   "sheets": [
     [
       "e4743b35-ca84-411d-a203-63bc6558e79f",
       "根目录"
+    ],
+    [
+      "f22cf757-de72-455c-93f1-ee82cfd890db",
+      "HC32F4A0"
+    ],
+    [
+      "b91b6b12-8e85-4904-8a22-a1edb32b38aa",
+      "POWER"
+    ],
+    [
+      "9ba74877-0318-4395-a528-ce65b781046a",
+      "CONNECTOR"
     ]
   ],
   "text_variables": {},
