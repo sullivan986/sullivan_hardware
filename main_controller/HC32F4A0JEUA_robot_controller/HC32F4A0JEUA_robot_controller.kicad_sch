@@ -11,18 +11,45 @@
 		(company "Firefly WorkShop & sullivan_hardware")
 	)
 	(lib_symbols)
-	(text "24V->5V"
-		(exclude_from_sim no)
-		(at 88.646 194.31 0)
-		(effects
-			(font
-				(face "KiCad Font")
-				(size 2.032 2.032)
-				(thickness 0.254)
-				(italic yes)
-			)
+	(bus
+		(pts
+			(xy 146.05 78.74) (xy 157.48 78.74)
 		)
-		(uuid "69b20e7b-2e17-4ad2-9a8d-b4cb5417b75f")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4390755f-7876-4102-9883-526929bf1b25")
+	)
+	(bus
+		(pts
+			(xy 157.48 76.2) (xy 146.05 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d6d3626-7e94-4116-b064-96209222db80")
+	)
+	(bus
+		(pts
+			(xy 73.66 66.04) (xy 93.98 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cef03e68-125e-4e52-a107-64037db8d483")
+	)
+	(bus
+		(pts
+			(xy 93.98 68.58) (xy 73.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d298c597-c49b-49ef-8ec2-6924be231a76")
 	)
 	(image
 		(at 270.51 173.99)
@@ -8807,7 +8834,7 @@
 		)
 	)
 	(sheet
-		(at 162.56 44.45)
+		(at 157.48 64.77)
 		(size 22.86 41.91)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8824,7 +8851,7 @@
 		)
 		(uuid "9ba74877-0318-4395-a528-ce65b781046a")
 		(property "Sheetname" "CONNECTOR"
-			(at 162.56 43.7384 0)
+			(at 157.48 64.0584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8835,7 +8862,7 @@
 			)
 		)
 		(property "Sheetfile" "CONNECTOR.kicad_sch"
-			(at 162.56 86.9446 0)
+			(at 157.48 107.2646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8846,7 +8873,7 @@
 			)
 		)
 		(pin "CH343_RX" input
-			(at 162.56 50.8 180)
+			(at 157.48 71.12 180)
 			(uuid "64621f5f-dcc0-49f6-aff9-42a0655923f4")
 			(effects
 				(font
@@ -8856,7 +8883,7 @@
 			)
 		)
 		(pin "CH343_TX" output
-			(at 162.56 53.34 180)
+			(at 157.48 73.66 180)
 			(uuid "1d38d3bf-01e9-4fd4-9208-48e503ed7d53")
 			(effects
 				(font
@@ -8866,7 +8893,7 @@
 			)
 		)
 		(pin "{ULPI}" bidirectional
-			(at 162.56 55.88 180)
+			(at 157.48 76.2 180)
 			(uuid "f548b5ee-ec9e-4e6f-980f-408ee619137e")
 			(effects
 				(font
@@ -8875,8 +8902,18 @@
 				(justify left)
 			)
 		)
+		(pin "{QSPI}" bidirectional
+			(at 157.48 78.74 180)
+			(uuid "fc0cfb03-b599-41bf-9406-b43cada0f838")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
-			(project "HC32F460JEUA_robot_controller"
+			(project "HC32F4A0JEUA_robot_controller"
 				(path "/e4743b35-ca84-411d-a203-63bc6558e79f"
 					(page "4")
 				)
@@ -8884,7 +8921,7 @@
 		)
 	)
 	(sheet
-		(at 39.37 46.99)
+		(at 53.34 63.5)
 		(size 20.32 27.94)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8901,7 +8938,7 @@
 		)
 		(uuid "b91b6b12-8e85-4904-8a22-a1edb32b38aa")
 		(property "Sheetname" "POWER"
-			(at 39.37 46.2784 0)
+			(at 53.34 62.7884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8912,7 +8949,7 @@
 			)
 		)
 		(property "Sheetfile" "POWER.kicad_sch"
-			(at 39.37 75.5146 0)
+			(at 53.34 92.0246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8922,8 +8959,28 @@
 				(justify left top)
 			)
 		)
+		(pin "{PGA}" output
+			(at 73.66 66.04 0)
+			(uuid "500ad872-2e36-47de-be13-d7c837c49700")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{GATE_DRV}" input
+			(at 73.66 68.58 0)
+			(uuid "1356a1d8-8c54-4226-80d1-98fbf6748895")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
-			(project "HC32F460JEUA_robot_controller"
+			(project "HC32F4A0JEUA_robot_controller"
 				(path "/e4743b35-ca84-411d-a203-63bc6558e79f"
 					(page "3")
 				)
@@ -8931,7 +8988,7 @@
 		)
 	)
 	(sheet
-		(at 99.06 43.18)
+		(at 93.98 63.5)
 		(size 52.07 66.04)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8948,7 +9005,7 @@
 		)
 		(uuid "f22cf757-de72-455c-93f1-ee82cfd890db")
 		(property "Sheetname" "HC32F4A0"
-			(at 99.06 42.4684 0)
+			(at 93.98 62.7884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8959,7 +9016,7 @@
 			)
 		)
 		(property "Sheetfile" "HC32F4A0.kicad_sch"
-			(at 99.06 109.8046 0)
+			(at 93.98 130.1246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8969,8 +9026,48 @@
 				(justify left top)
 			)
 		)
+		(pin "{PGA}" input
+			(at 93.98 66.04 180)
+			(uuid "6d9c7860-3bed-4229-9876-0d1ecb6834c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{ULPI}" bidirectional
+			(at 146.05 76.2 0)
+			(uuid "bb6a71e1-be83-44fd-8cb6-99a3970d4a89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{QSPI}" bidirectional
+			(at 146.05 78.74 0)
+			(uuid "1a6ec59e-1717-42f6-8084-7e32a3e08847")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{GATE_DRV}" output
+			(at 93.98 68.58 180)
+			(uuid "c2f7cff5-f96b-449a-86b9-a2605c7366a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
-			(project "HC32F460JEUA_robot_controller"
+			(project "HC32F4A0JEUA_robot_controller"
 				(path "/e4743b35-ca84-411d-a203-63bc6558e79f"
 					(page "2")
 				)
